@@ -1,10 +1,8 @@
 #!/bin/sh
-# warikan のテスト。1件でも失敗すれば終了コード1
 cd "$(dirname "$0")" || exit 1
 gcc -std=c99 -Wall -Wextra -Werror -pedantic warikan.c -o warikan || exit 1
 fail=0
 
-# check テスト名 入力 期待する出力 期待する終了コード
 check() {
     actual=$(printf "$2" | ./warikan 2>/dev/null)
     status=$?
