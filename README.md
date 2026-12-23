@@ -15,6 +15,8 @@ $ sudo apt install -y git gcc
 $ git clone git@github.com:2k61063-coder/warikan.git
 $ cd warikan
 $ gcc -std=c99 -Wall -Wextra warikan.c -o warikan
+
+$ git clone https://github.com/2k61063-coder/warikan        #SSH鍵の設定が済んでいない方はこちらを
 ```
 
 ## 使い方
